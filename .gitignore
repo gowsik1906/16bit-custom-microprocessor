@@ -1,10 +1,17 @@
-.cache/
-.hw/
-.ip_user_files/
-.sim/
-.runs/
-.gen/
+# Vivado generated files
+*.cache/
+*.hw/
+*.ip_user_files/
+*.sim/
+*.runs/
+*.gen/
+
+# Logs and temporary files
 *.jou
 *.log
 *.str
 *.wdb
+*.pb
+
+# Vivado backup files
+*.xpr.bak
