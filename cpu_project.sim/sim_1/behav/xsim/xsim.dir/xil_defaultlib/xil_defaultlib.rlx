@@ -1,0 +1,15 @@
+0.6
+2017.4
+Dec 15 2017
+21:07:18
+C:/Users/anand/cpu_project/cpu_project.sim/sim_1/behav/xsim/glbl.v,1513215259,verilog,,,,glbl,,,,,,,,
+C:/Users/anand/cpu_project/cpu_project.srcs/sim_1/new/alu.v,1786036583,verilog,,C:/Users/anand/cpu_project/cpu_project.srcs/sim_1/new/control.v,,alu,,,,,,,,
+C:/Users/anand/cpu_project/cpu_project.srcs/sim_1/new/control.v,1786000607,verilog,,C:/Users/anand/cpu_project/cpu_project.srcs/sim_1/new/cpu_top.v,,control_unit,,,,,,,,
+C:/Users/anand/cpu_project/cpu_project.srcs/sim_1/new/cpu_top.v,1786038770,verilog,,C:/Users/anand/cpu_project/cpu_project.srcs/sim_1/new/hh.v,,cpu_top,,,,,,,,
+C:/Users/anand/cpu_project/cpu_project.srcs/sim_1/new/hh.v,1785999639,verilog,,C:/Users/anand/cpu_project/cpu_project.srcs/sim_1/new/hi.v,,pc_r,,,,,,,,
+C:/Users/anand/cpu_project/cpu_project.srcs/sim_1/new/hi.v,1786000763,verilog,,C:/Users/anand/cpu_project/cpu_project.srcs/sim_1/new/jj.v,,hi_register,,,,,,,,
+C:/Users/anand/cpu_project/cpu_project.srcs/sim_1/new/jj.v,1786037817,verilog,,C:/Users/anand/cpu_project/cpu_project.srcs/sim_1/new/lo.v,,rom_code,,,,,,,,
+C:/Users/anand/cpu_project/cpu_project.srcs/sim_1/new/lo.v,1786000818,verilog,,C:/Users/anand/cpu_project/cpu_project.srcs/sim_1/new/regf.v,,lo_register,,,,,,,,
+C:/Users/anand/cpu_project/cpu_project.srcs/sim_1/new/regf.v,1785999565,verilog,,C:/Users/anand/cpu_project/cpu_project.srcs/sim_1/new/status.v,,register_file,,,,,,,,
+C:/Users/anand/cpu_project/cpu_project.srcs/sim_1/new/status.v,1786000708,verilog,,C:/Users/anand/cpu_project/cpu_project.srcs/sim_1/new/tb.v,,status_register,,,,,,,,
+C:/Users/anand/cpu_project/cpu_project.srcs/sim_1/new/tb.v,1786001033,verilog,,,,cpu_tb,,,,,,,,

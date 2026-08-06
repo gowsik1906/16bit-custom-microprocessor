@@ -1,0 +1,18 @@
+# compile verilog/system verilog design source files
+verilog xil_defaultlib  \
+"../../../../cpu_project.srcs/sim_1/new/alu.v" \
+"../../../../cpu_project.srcs/sim_1/new/control.v" \
+"../../../../cpu_project.srcs/sim_1/new/cpu_top.v" \
+"../../../../cpu_project.srcs/sim_1/new/hh.v" \
+"../../../../cpu_project.srcs/sim_1/new/hi.v" \
+"../../../../cpu_project.srcs/sim_1/new/jj.v" \
+"../../../../cpu_project.srcs/sim_1/new/lo.v" \
+"../../../../cpu_project.srcs/sim_1/new/regf.v" \
+"../../../../cpu_project.srcs/sim_1/new/status.v" \
+"../../../../cpu_project.srcs/sim_1/new/tb.v" \
+
+# compile glbl module
+verilog xil_defaultlib "glbl.v"
+
+# Do not sort compile order
+nosort

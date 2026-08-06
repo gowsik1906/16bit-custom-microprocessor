@@ -1,0 +1,196 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wave_config>
+   <wave_state>
+   </wave_state>
+   <db_ref_list>
+      <db_ref path="cpu_tb_behav.wdb" id="1">
+         <top_modules>
+            <top_module name="cpu_tb" />
+            <top_module name="glbl" />
+         </top_modules>
+      </db_ref>
+   </db_ref_list>
+   <zoom_setting>
+      <ZoomStartTime time="0fs"></ZoomStartTime>
+      <ZoomEndTime time="335269873fs"></ZoomEndTime>
+      <Cursor1Time time="520000000fs"></Cursor1Time>
+   </zoom_setting>
+   <column_width_setting>
+      <NameColumnWidth column_width="113"></NameColumnWidth>
+      <ValueColumnWidth column_width="80"></ValueColumnWidth>
+   </column_width_setting>
+   <WVObjectSize size="43" />
+   <wvobject fp_name="/cpu_tb/clk" type="logic">
+      <obj_property name="ElementShortName">clk</obj_property>
+      <obj_property name="ObjectShortName">clk</obj_property>
+   </wvobject>
+   <wvobject fp_name="/cpu_tb/rst" type="logic">
+      <obj_property name="ElementShortName">rst</obj_property>
+      <obj_property name="ObjectShortName">rst</obj_property>
+   </wvobject>
+   <wvobject fp_name="/cpu_tb/dut/PC/pc_in" type="array">
+      <obj_property name="ElementShortName">pc_in[15:0]</obj_property>
+      <obj_property name="ObjectShortName">pc_in[15:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/cpu_tb/dut/CU/alu_op" type="array">
+      <obj_property name="ElementShortName">alu_op[4:0]</obj_property>
+      <obj_property name="ObjectShortName">alu_op[4:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/cpu_tb/dut/PC/clk" type="logic">
+      <obj_property name="ElementShortName">clk</obj_property>
+      <obj_property name="ObjectShortName">clk</obj_property>
+   </wvobject>
+   <wvobject fp_name="/cpu_tb/dut/PC/rst" type="logic">
+      <obj_property name="ElementShortName">rst</obj_property>
+      <obj_property name="ObjectShortName">rst</obj_property>
+   </wvobject>
+   <wvobject fp_name="/cpu_tb/dut/PC/pc_load" type="logic">
+      <obj_property name="ElementShortName">pc_load</obj_property>
+      <obj_property name="ObjectShortName">pc_load</obj_property>
+   </wvobject>
+   <wvobject fp_name="/cpu_tb/dut/PC/pc_in" type="array">
+      <obj_property name="ElementShortName">pc_in[15:0]</obj_property>
+      <obj_property name="ObjectShortName">pc_in[15:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/cpu_tb/dut/PC/pc_out" type="array">
+      <obj_property name="ElementShortName">pc_out[15:0]</obj_property>
+      <obj_property name="ObjectShortName">pc_out[15:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/cpu_tb/dut/ROM/addr" type="array">
+      <obj_property name="ElementShortName">addr[15:0]</obj_property>
+      <obj_property name="ObjectShortName">addr[15:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/cpu_tb/dut/ROM/data" type="array">
+      <obj_property name="ElementShortName">data[38:0]</obj_property>
+      <obj_property name="ObjectShortName">data[38:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/cpu_tb/dut/SR/clk" type="logic">
+      <obj_property name="ElementShortName">clk</obj_property>
+      <obj_property name="ObjectShortName">clk</obj_property>
+   </wvobject>
+   <wvobject fp_name="/cpu_tb/dut/SR/rst" type="logic">
+      <obj_property name="ElementShortName">rst</obj_property>
+      <obj_property name="ObjectShortName">rst</obj_property>
+   </wvobject>
+   <wvobject fp_name="/cpu_tb/dut/SR/status_load" type="logic">
+      <obj_property name="ElementShortName">status_load</obj_property>
+      <obj_property name="ObjectShortName">status_load</obj_property>
+   </wvobject>
+   <wvobject fp_name="/cpu_tb/dut/SR/N_in" type="logic">
+      <obj_property name="ElementShortName">N_in</obj_property>
+      <obj_property name="ObjectShortName">N_in</obj_property>
+   </wvobject>
+   <wvobject fp_name="/cpu_tb/dut/SR/Z_in" type="logic">
+      <obj_property name="ElementShortName">Z_in</obj_property>
+      <obj_property name="ObjectShortName">Z_in</obj_property>
+   </wvobject>
+   <wvobject fp_name="/cpu_tb/dut/SR/C_in" type="logic">
+      <obj_property name="ElementShortName">C_in</obj_property>
+      <obj_property name="ObjectShortName">C_in</obj_property>
+   </wvobject>
+   <wvobject fp_name="/cpu_tb/dut/SR/V_in" type="logic">
+      <obj_property name="ElementShortName">V_in</obj_property>
+      <obj_property name="ObjectShortName">V_in</obj_property>
+   </wvobject>
+   <wvobject fp_name="/cpu_tb/dut/SR/N" type="logic">
+      <obj_property name="ElementShortName">N</obj_property>
+      <obj_property name="ObjectShortName">N</obj_property>
+   </wvobject>
+   <wvobject fp_name="/cpu_tb/dut/SR/Z" type="logic">
+      <obj_property name="ElementShortName">Z</obj_property>
+      <obj_property name="ObjectShortName">Z</obj_property>
+   </wvobject>
+   <wvobject fp_name="/cpu_tb/dut/SR/C" type="logic">
+      <obj_property name="ElementShortName">C</obj_property>
+      <obj_property name="ObjectShortName">C</obj_property>
+   </wvobject>
+   <wvobject fp_name="/cpu_tb/dut/SR/V" type="logic">
+      <obj_property name="ElementShortName">V</obj_property>
+      <obj_property name="ObjectShortName">V</obj_property>
+   </wvobject>
+   <wvobject fp_name="/cpu_tb/dut/RF/clk" type="logic">
+      <obj_property name="ElementShortName">clk</obj_property>
+      <obj_property name="ObjectShortName">clk</obj_property>
+   </wvobject>
+   <wvobject fp_name="/cpu_tb/dut/RF/rst" type="logic">
+      <obj_property name="ElementShortName">rst</obj_property>
+      <obj_property name="ObjectShortName">rst</obj_property>
+   </wvobject>
+   <wvobject fp_name="/cpu_tb/dut/RF/rs1_sel" type="array">
+      <obj_property name="ElementShortName">rs1_sel[1:0]</obj_property>
+      <obj_property name="ObjectShortName">rs1_sel[1:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/cpu_tb/dut/RF/rs2_sel" type="array">
+      <obj_property name="ElementShortName">rs2_sel[1:0]</obj_property>
+      <obj_property name="ObjectShortName">rs2_sel[1:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/cpu_tb/dut/RF/rd_sel" type="array">
+      <obj_property name="ElementShortName">rd_sel[1:0]</obj_property>
+      <obj_property name="ObjectShortName">rd_sel[1:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/cpu_tb/dut/RF/write_data" type="array">
+      <obj_property name="ElementShortName">write_data[15:0]</obj_property>
+      <obj_property name="ObjectShortName">write_data[15:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/cpu_tb/dut/RF/reg_write" type="logic">
+      <obj_property name="ElementShortName">reg_write</obj_property>
+      <obj_property name="ObjectShortName">reg_write</obj_property>
+   </wvobject>
+   <wvobject fp_name="/cpu_tb/dut/RF/rs1_data" type="array">
+      <obj_property name="ElementShortName">rs1_data[15:0]</obj_property>
+      <obj_property name="ObjectShortName">rs1_data[15:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/cpu_tb/dut/RF/rs2_data" type="array">
+      <obj_property name="ElementShortName">rs2_data[15:0]</obj_property>
+      <obj_property name="ObjectShortName">rs2_data[15:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/cpu_tb/dut/RF/regs" type="array">
+      <obj_property name="ElementShortName">regs[0:3][15:0]</obj_property>
+      <obj_property name="ObjectShortName">regs[0:3][15:0]</obj_property>
+      <obj_property name="isExpanded"></obj_property>
+   </wvobject>
+   <wvobject fp_name="/cpu_tb/dut/RF/i" type="array">
+      <obj_property name="ElementShortName">i[31:0]</obj_property>
+      <obj_property name="ObjectShortName">i[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/cpu_tb/dut/HI/clk" type="logic">
+      <obj_property name="ElementShortName">clk</obj_property>
+      <obj_property name="ObjectShortName">clk</obj_property>
+   </wvobject>
+   <wvobject fp_name="/cpu_tb/dut/HI/rst" type="logic">
+      <obj_property name="ElementShortName">rst</obj_property>
+      <obj_property name="ObjectShortName">rst</obj_property>
+   </wvobject>
+   <wvobject fp_name="/cpu_tb/dut/HI/hi_load" type="logic">
+      <obj_property name="ElementShortName">hi_load</obj_property>
+      <obj_property name="ObjectShortName">hi_load</obj_property>
+   </wvobject>
+   <wvobject fp_name="/cpu_tb/dut/HI/hi_in" type="array">
+      <obj_property name="ElementShortName">hi_in[15:0]</obj_property>
+      <obj_property name="ObjectShortName">hi_in[15:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/cpu_tb/dut/HI/hi_out" type="array">
+      <obj_property name="ElementShortName">hi_out[15:0]</obj_property>
+      <obj_property name="ObjectShortName">hi_out[15:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/cpu_tb/dut/LO/clk" type="logic">
+      <obj_property name="ElementShortName">clk</obj_property>
+      <obj_property name="ObjectShortName">clk</obj_property>
+   </wvobject>
+   <wvobject fp_name="/cpu_tb/dut/LO/rst" type="logic">
+      <obj_property name="ElementShortName">rst</obj_property>
+      <obj_property name="ObjectShortName">rst</obj_property>
+   </wvobject>
+   <wvobject fp_name="/cpu_tb/dut/LO/lo_load" type="logic">
+      <obj_property name="ElementShortName">lo_load</obj_property>
+      <obj_property name="ObjectShortName">lo_load</obj_property>
+   </wvobject>
+   <wvobject fp_name="/cpu_tb/dut/LO/lo_in" type="array">
+      <obj_property name="ElementShortName">lo_in[15:0]</obj_property>
+      <obj_property name="ObjectShortName">lo_in[15:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/cpu_tb/dut/LO/lo_out" type="array">
+      <obj_property name="ElementShortName">lo_out[15:0]</obj_property>
+      <obj_property name="ObjectShortName">lo_out[15:0]</obj_property>
+   </wvobject>
+</wave_config>
